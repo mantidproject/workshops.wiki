@@ -19,6 +19,8 @@ As this is a limited workshop due to time constraints of remote working across m
 
 ## Preparation
 
+During the workshop we will be trying to code so please come with a machine capable of doing this.
+
 By way of introduction we would like each attendee to prepare a slide about themselves as so that we can get to know each other.
 We will collate the slides into a single deck before the meeting to avoid having to switch screen shares constantly.
 Please create a single page PDF with the following content:
@@ -43,5 +45,17 @@ This can all be done entirely on the GitHub interface as follows:
 
 ### Day 1
 
-- 13:30: Introduction to Developer Workshop (Martyn Gigg) (5 mins)
-- 13:35 - 14:00: Developer introduction lightning talks (All) (~25-30 mins)
+Timings are approximate.
+
+- **13:30**: Introduction to Developer Workshop (Martyn Gigg)
+- **13:35 - 14:00**: Developer introduction lightning talks (All)
+- **14:00 - 15:00**: Group coding exercise: the idea is to get those who don't work together to tackle some exercises together. (All)
+                 We'll split the whole group into smaller groups (3-4) and each group can have a got at tackling the problems
+                 defined in last year's [Advent of Code](https://adventofcode.com/2020). Kudos will got to those who get the furthest
+                 in the hour. We will try using PyCharm Pro and the coding-sharing features. Only 1 member of each team will need a
+                 pro licence and we'll try and organize this beforehand.
+- **15:00 - 15:15**: Break. Tea/coffee not provided :(
+- **15:15 - 15:25**: An overview of Ensemble Programming (Gemma Guest)
+- **15:25 - 15:35**: xpi: An idea for a new api based around experiments/dask (Gagik Vardanyan)
+- **15:35 - 15:45**: CppCheck and What It Can Do For You: It's not just a pain! (Tom Hampson)
+- **15:45 - End**: Conda: An introduction & how will it work with Mantid. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!)

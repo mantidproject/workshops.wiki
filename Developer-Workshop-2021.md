@@ -30,6 +30,7 @@ Please create a single page PDF with the following content:
  - Facility affiliation
  - Expertise
  - Current work/projects
+ - Hobby
 
 Once you have created the PDF slide, please include your name in the file name, create a pull request into the [developer-workshops/2021-12/developer-intro-slides directory](/mantidproject/workshops/tree/main/developer/2021-12/developer-intro-slides) into this repository.
 This can all be done entirely on the GitHub interface as follows:

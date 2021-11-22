@@ -50,16 +50,17 @@ Timings are approximate.
 
 - **13:30 - 13:35**: Introduction to Developer Workshop (Martyn Gigg)
 - **13:35 - 14:00**: Developer introduction lightning talks (All)
+- **15:15 - 15:25**: An overview of Ensemble Programming (Gemma Guest)
 - **14:00 - 15:00**: Group coding exercise: the idea is to get those who don't work together to tackle some exercises together. (All)
                  We'll split the whole group into smaller groups (3-4) and each group can have a got at tackling the problems
                  defined in last year's [Advent of Code](https://adventofcode.com/2020). Kudos will got to those who get the furthest
                  in the hour. We will try using PyCharm Pro and the coding-sharing features. Only 1 member of each team will need a
                  pro licence and we'll try and organize this beforehand.
 - **15:00 - 15:15**: Break. Tea/coffee not provided :(
-- **15:15 - 15:25**: An overview of Ensemble Programming (Gemma Guest)
-- **15:25 - 15:35**: xpi: An idea for a new api based around experiments/dask (Gagik Vardanyan)
+- **15:25 - 15:35**: xapi: An idea for a new api based around experiments/dask (Gagik Vardanyan)
 - **15:35 - 15:45**: CppCheck and What It Can Do For You: It's not just a pain! (Tom Hampson)
-- **15:45 - 16:30**: Conda: An introduction & how will it work with Mantid. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!)
+- ** **: Jenkins/CI: Walk through of setup. What do I do if something fails? etc (David & Martyn)
+- **15:45 - 16:30**: Conda: An introduction & how will it work with Mantid. Including motivational elements. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!) (Tom Hampson & Sam Jones)
   - Flexible end time depending on how much people want to play with Conda and ask questions
 
 ### Day 2

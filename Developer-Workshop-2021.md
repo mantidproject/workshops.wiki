@@ -80,7 +80,7 @@ Timings are approximate.
 #### Code Camp Ideas
 
 - Reviewing/fixing unreliable tests
-- Reviewing/fixing slow tests
+- Reviewing/fixing slow tests. Generate list using script.
 - Driving down CppCheck warnings to zero 
 - Folding system tests into `ctest`
 - Investigate using links rather than copying Test Data Files on Windows

@@ -40,7 +40,9 @@ This can all be done entirely on the GitHub interface as follows:
  - click through the to the `technical-working-group/workshops/developer-workshop-2021-12/intro-slides` directory
  - click "Add file->Upload files"
  - drag the pdf into the square as shown on the page and click commit.
- - navigate to the "Pull Requests" tab and create a new pull request into the base "mantidproject/governance" repository
+ - navigate to the "Pull Requests" tab and create a new pull request into the base "mantidproject/workshops" repository
+
+Please have this uploaded in the above location by the end of the day in the US on Tuesday 30th November.
 
 ## Agenda
 

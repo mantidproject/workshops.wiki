@@ -2,6 +2,7 @@ This document contains the agenda for the 2021 Mantid Developer Workshop.
 Due to the ongoing Covid-19 pandemic the meeting is organized as a remote workshop with everyone attending via Zoom.
 
 Organizers: Technical Working Group (twg(AT)mantidproject.org)
+
 Dates: 2nd/3rd December 2021
 Times: 
   - Grenwich Mean Time (GMT): 13:30 - 16:30

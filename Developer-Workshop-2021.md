@@ -47,7 +47,7 @@ This can all be done entirely on the GitHub interface as follows:
 
 Timings are approximate.
 
-- **13:30**: Introduction to Developer Workshop (Martyn Gigg)
+- **13:30 - 13:35**: Introduction to Developer Workshop (Martyn Gigg)
 - **13:35 - 14:00**: Developer introduction lightning talks (All)
 - **14:00 - 15:00**: Group coding exercise: the idea is to get those who don't work together to tackle some exercises together. (All)
                  We'll split the whole group into smaller groups (3-4) and each group can have a got at tackling the problems
@@ -58,4 +58,19 @@ Timings are approximate.
 - **15:15 - 15:25**: An overview of Ensemble Programming (Gemma Guest)
 - **15:25 - 15:35**: xpi: An idea for a new api based around experiments/dask (Gagik Vardanyan)
 - **15:35 - 15:45**: CppCheck and What It Can Do For You: It's not just a pain! (Tom Hampson)
-- **15:45 - End**: Conda: An introduction & how will it work with Mantid. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!)
+- **15:45 - 16:30**: Conda: An introduction & how will it work with Mantid. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!)
+  - Flexible end time depending on how much people want to play with Conda and ask questions
+
+### Day 2
+
+Timings are approximate.
+
+- **13:30 - 13:45**: Introduction to the day. Code camp to work on improvements to Mantid (Martyn)
+  - Gather gripes/ideas for improvements to work on in small groups
+  - Split into small groups (3-4)
+- **13:45 - 14:45**: Work in small groups on tasks
+- **14:45 - 15:00**: Break. Tea/coffee not provided :(
+- **15:00 - 15:15**: Feedback from first set of tasks. Are you finished?
+- **15:15 - 15:20**: Assign new tasks or teams can continue on with previous
+- **15:20 - 16:20**: Work in small groups on tasks
+- **16:20 - 16:30**: Feedback and closeout

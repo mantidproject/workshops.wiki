@@ -4,6 +4,7 @@ Due to the ongoing Covid-19 pandemic the meeting is organized as a remote worksh
 Organizers: Technical Working Group (twg(AT)mantidproject.org)
 
 Dates: 2nd/3rd December 2021
+
 Times: 
   - Grenwich Mean Time (GMT): 13:30 - 16:30
   - Central European Time (CET): 14:30 - 17:30

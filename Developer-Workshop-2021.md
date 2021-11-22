@@ -22,9 +22,9 @@ As this is a limited workshop due to time constraints of remote working across m
 
 ## Preparation
 
-During the workshop we will be trying to code so please come with a machine capable of doing this.
+1. During the workshop we will be trying to code so please come with a machine capable of doing this.
 
-By way of introduction we would like each attendee to prepare a slide about themselves so that we can get to know each other.
+2. By way of introduction we would like each attendee to prepare a slide about themselves so that we can get to know each other.
 We will collate the slides into a single deck before the meeting to avoid having to switch screen shares constantly.
 Please create a single page PDF with the following content, an example can be seen [here](/mantidproject/workshops/blob/main/developer/2021-12/developer-intro-slides/IntroTemplateExample.pdf):
 
@@ -46,6 +46,8 @@ This can all be done entirely on the GitHub interface as follows:
  - navigate to the "Pull Requests" tab and create a new pull request into the base "mantidproject/workshops" repository
 
 Please have this uploaded in the above location by the end of the day in the US on Tuesday 30th November.
+
+3. The second day is a code-camp session where we will aim to tackle issues that we think can improve the lives for developers. Please have a think about topics that we can tackle.
 
 ## Agenda
 

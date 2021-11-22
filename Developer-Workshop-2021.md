@@ -50,17 +50,17 @@ Timings are approximate.
 
 - **13:30 - 13:35**: Introduction to Developer Workshop (Martyn Gigg)
 - **13:35 - 14:00**: Developer introduction lightning talks (All)
-- **15:15 - 15:25**: An overview of Ensemble Programming (Gemma Guest)
-- **14:00 - 15:00**: Group coding exercise: the idea is to get those who don't work together to tackle some exercises together. (All)
+- **14:00 - 14:10**: An overview of Ensemble Programming (Gemma Guest)
+- **14:10 - 15:10**: Group coding exercise: the idea is to get those who don't work together to tackle some exercises together. (All)
                  We'll split the whole group into smaller groups (3-4) and each group can have a got at tackling the problems
                  defined in last year's [Advent of Code](https://adventofcode.com/2020). Kudos will got to those who get the furthest
                  in the hour. We will try using PyCharm Pro and the coding-sharing features. Only 1 member of each team will need a
                  pro licence and we'll try and organize this beforehand.
-- **15:00 - 15:15**: Break. Tea/coffee not provided :(
-- **15:25 - 15:35**: xapi: An idea for a new api based around experiments/dask (Gagik Vardanyan)
-- **15:35 - 15:45**: CppCheck and What It Can Do For You: It's not just a pain! (Tom Hampson)
-- ** **: Jenkins/CI: Walk through of setup. What do I do if something fails? etc (David & Martyn)
-- **15:45 - 16:30**: Conda: An introduction & how will it work with Mantid. Including motivational elements. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!) (Tom Hampson & Sam Jones)
+- **15:10 - 15:30**: Break. Tea/coffee not provided :(
+- **15:30 - 15:40**: xapi: An idea for a new api based around experiments/dask (Gagik Vardanyan)
+- **15:40 - 15:50**: CppCheck and What It Can Do For You: It's not just a pain! (Tom Hampson)
+- **15:50 - 16:00**: Jenkins/CI: Walk through of setup. What do I do if something fails? etc (David & Martyn)
+- **16:00 - 16:30**: Conda: An introduction & how will it work with Mantid. Including motivational elements. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!) (Tom Hampson & Sam Jones)
   - Flexible end time depending on how much people want to play with Conda and ask questions
 
 ### Day 2
@@ -75,10 +75,20 @@ Timings are approximate.
 - **15:00 - 15:15**: Feedback from first set of tasks. Are you finished?
 - **15:15 - 15:20**: Assign new tasks or teams can continue on with previous
 - **15:20 - 16:20**: Work in small groups on tasks
-- **16:20 - 16:30**: Feedback and closeout
+- **16:20 - 16:30**: Feedback and close out
 
-#### Code Camp Ideas
+#### Code Camp
 
+We'd very much like the team to drive what is covered here.
+
+Issues to tackle:
+
+*To be determined on day 2*
+
+
+
+Suggestions from the TWG:
+- Discussion of improvements to current review mechanism, including aspects such as code owners
 - Reviewing/fixing unreliable tests
 - Reviewing/fixing slow tests. Generate list using script.
 - Driving down CppCheck warnings to zero 

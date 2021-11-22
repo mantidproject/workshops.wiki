@@ -21,16 +21,16 @@ As this is a limited workshop due to time constraints of remote working across m
 
 During the workshop we will be trying to code so please come with a machine capable of doing this.
 
-By way of introduction we would like each attendee to prepare a slide about themselves as so that we can get to know each other.
+By way of introduction we would like each attendee to prepare a slide about themselves so that we can get to know each other.
 We will collate the slides into a single deck before the meeting to avoid having to switch screen shares constantly.
-Please create a single page PDF with the following content:
+Please create a single page PDF with the following content, an example can be seen [here](/mantidproject/workshops/blob/main/developer/2021-12/developer-intro-slides/IntroTemplateExample.pdf):
 
  - A photo
  - Name
  - Facility affiliation
  - Expertise
  - Current work/projects
- - Hobby
+ - Hobby/Non-work interests
 
 Once you have created the PDF slide, please include your name in the file name, create a pull request into the [developer-workshops/2021-12/developer-intro-slides directory](/mantidproject/workshops/tree/main/developer/2021-12/developer-intro-slides) into this repository.
 This can all be done entirely on the GitHub interface as follows:

@@ -74,3 +74,10 @@ Timings are approximate.
 - **15:15 - 15:20**: Assign new tasks or teams can continue on with previous
 - **15:20 - 16:20**: Work in small groups on tasks
 - **16:20 - 16:30**: Feedback and closeout
+
+#### Code Camp Ideas
+
+- Fixing unreliable tests
+- Driving down CppCheck warnings to zero 
+- Folding system tests into `ctest`
+- Investigate using links rather than copying Test Data Files on Windows

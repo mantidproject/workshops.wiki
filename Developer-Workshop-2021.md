@@ -66,7 +66,6 @@ Timings are approximate.
 - **15:10 - 15:30**: Break. Tea/coffee not provided :(
 - **15:30 - 15:40**: xapi: An idea for a new api based around experiments/dask (Gagik Vardanyan)
 - **15:40 - 15:50**: CppCheck and What It Can Do For You: It's not just a pain! (Tom Hampson)
-- **15:50 - 16:00**: Jenkins/CI: Walk through of setup. What do I do if something fails? etc (David & Martyn)
 - **16:00 - 16:30**: Conda: An introduction & how will it work with Mantid. Including motivational elements. A talk plus the chance to get setup with a mantid conda development environment while we are all together so we can work out the kinks (if any!) (Tom Hampson & Sam Jones)
   - Flexible end time depending on how much people want to play with Conda and ask questions
 
@@ -74,7 +73,9 @@ Timings are approximate.
 
 Timings are approximate.
 
-- **13:30 - 13:45**: Introduction to the day. Code camp to work on improvements to Mantid (Martyn)
+- **13:30 - 13:45**: Introduction to the day.
+- **13:30 - 13:45**: Jenkins/CI: Walk through of setup. What do I do if something fails? etc (David)
+- **13:45-13:50**: Code camp to work on improvements to Mantid (Martyn)
   - Gather gripes/ideas for improvements to work on in small groups
   - Split into small groups (3-4)
 - **13:45 - 14:45**: Work in small groups on tasks

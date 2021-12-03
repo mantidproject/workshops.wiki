@@ -102,3 +102,4 @@ Suggestions from the TWG:
 - Driving down CppCheck warnings to zero 
 - Folding system tests into `ctest`
 - Investigate using links rather than copying Test Data Files on Windows
+- Labelling "core" algorithms
